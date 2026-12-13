@@ -52,6 +52,7 @@ Below is a detailed comparison of major startup programs, sorted in **descending
 | **[Segment Startup Program](https://segment.com/industry/startups/)** | **$8 Billion Valuation** (Twilio Segment ~$4.1B Rev) | $120.00/month (Segment Team Plan up to 10k MTUs) | Free Forever Plan (1,000 MTUs/month, 2 source integrations, 300+ destinations) | **$25,000 in Segment credits** for 12 months + access to startup deal perks & analytics coaching. |
 | **[DigitalOcean Hatch](https://www.digitalocean.com/hatch)** | **$3.5 Billion Market Cap** (~$720M Annual Rev) | $4.00/month (Basic Droplet 512MB RAM / 1 vCPU) | $200 free credit valid for 60 days for all new account signups | **Up to $100,000 in DigitalOcean cloud credits** for 12 months + technical support & community. |
 | **[OVHcloud Startup Program](https://www.ovhcloud.com/en/startup-program/)** | **$1.8 Billion Market Cap** (~$960M Annual Rev) | €3.50/month (€0.005/hour VPS Starter Instance) | €200 free trial credit valid for 30 days for public cloud testing | **Up to €100,000 in cloud credits** over 12 months, sovereign EU cloud hosting & dedicated support. |
+| **[Creditable Builder Program](https://creditable.vc/perks)** | Not disclosed | Proposed 7% equity under a separate agreement | Free application and [startup credit checker](https://creditable.vc/startup-credit-checker) | Selected partners get a funded **$200/month AI plan**, a builder network and help applying for provider credits. Awards depend on eligibility. |
 
 ---
 
